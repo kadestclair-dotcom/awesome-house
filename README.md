@@ -1,3 +1,13 @@
+> **Development paused — the app still works.**
+>
+> Awesome House is on pause while I decide its future. The current release (0.16.1) still works as released, and existing releases remain available to download.
+>
+> No new features are planned during the pause, and no timeline is promised for a return. I'll revisit the decision in February 2027. If development resumes, this notice will be updated.
+>
+> Bug reports are still welcome as issues, but please don't expect a fix during the pause.
+
+---
+
 # Awesome House
 
 [![Awesome House: know what it's worth before you list it](docs/images/banner.png)](https://kadestclair-dotcom.github.io/awesome-house/)
